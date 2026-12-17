@@ -2,7 +2,7 @@
 
 Heres my map
 
-<iframe src="map.html" height=500 width=500><iframe>
+<iframe src="map.html" height=1500 width=1500><iframe>
 
 
 You can also view the map as its own web page [here](map.html)
